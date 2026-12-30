@@ -55,7 +55,7 @@ def test_wrong_password(driver):
     assert "Your password is invalid!" in message.text
     assert driver.current_url != SECURE_URL
 
-
+# Test Jenkins automatic build
 # TEST 4: Correct credentials
 def test_correct_credentials(driver):
     login(driver, "tomsmith", "SuperSecretPassword!")
@@ -70,3 +70,4 @@ def test_correct_credentials(driver):
 
     assert driver.current_url == SECURE_URL
     assert "You logged into a secure area!" in message.text
+# Test Jenkins automatic build
